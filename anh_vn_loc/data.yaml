@@ -1,0 +1,8 @@
+train: train/images
+names:
+  0: oto
+  1: xe bus
+  2: xe dap
+  3: xe may
+  4: xe tai
+nc: 5

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['oto', 'xe bus', 'xe dap', 'xe may', 'xe tai']
+
+roboflow:
+  workspace: anh-le-hoang
+  project: vehicle-rmsqi
+  version: 1
+  license: Private
+  url: https://app.roboflow.com/anh-le-hoang/vehicle-rmsqi/1
